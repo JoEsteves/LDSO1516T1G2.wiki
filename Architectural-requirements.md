@@ -80,3 +80,15 @@ tmp - Rails uses this directory to hold temporary files for intermediate process
 vendor - Libraries provided by third-party vendors (such as security libraries or database utilities beyond the basic Rails distribution) go here.
 
 Image 3 -   UML Deployment Diagram
+
+
+###5. Key design decisions
+
+Our initial design decisions were made upon choosing the right technologies. For quick, responsive interface development, we choose bootstrap. Enforcing this decision is the fact that we will not use a native mobile app, instead we will use a web app.
+We chose rails over grails, since we want a MVC based framework, upon which we will stack other technologies like Angular.js. To support this decision is, the fact that other than server requests we don’t have many asynchronous actions, and the requests itself should be simple and fast. To counter the need for heavy requests and asynchronous requests we will use promises and web workers.
+
+The database of our preference is PostgreSQL rather than MongoDB since we are more comfortable with relational databases and since our database needs fits PostgreSQL better.
+ 
+We will have an authentication system to control security violations and other system other abuses on the system.
+We decided upon a logging system on administrative actions to better manage potential conflicts on administrative action.
+Input verification with error handling on json (server response).
