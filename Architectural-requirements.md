@@ -23,7 +23,7 @@ development efficiency, by choosing the newest technologies in its stable versio
 |PostgreSQL    |9.4.5   |
 |Ruby on Rails |4.2     |
 
-Table 1 - Technologies
+##### Table 1 - Technologies
 
 * **Bootstrap**  -  free and open-source collection of tools for creating websites and web applications. It contains HTML- and CSS-based design templates for typography, forms, buttons, navigation and other interface components, as well as optional JavaScript extensions. It aims to ease the development of dynamic websites and web applications.
 
@@ -98,12 +98,14 @@ Image 3 -   UML Deployment Diagram
 
 ###5. Key design decisions
 
-Our initial design decisions were made upon choosing the right technologies. For quick, responsive interface development, we choose bootstrap. Enforcing this decision is the fact that we will not use a native mobile app, instead we will use a web app.
-We chose rails over grails, since we want a MVC based framework, upon which we will stack other technologies like Angular.js. To support this decision is, the fact that other than server requests we don’t have many asynchronous actions, and the requests itself should be simple and fast. To counter the need for heavy requests and asynchronous requests we will use promises and web workers.
+A key design decision that was made while planning the implementation of this project was to base the architecture on a proven web development framework. We chose Ruby on Rails for a number of reasons:
 
-The database of our preference is PostgreSQL rather than MongoDB since we are more comfortable with relational databases and since our database needs fits PostgreSQL better.
- 
-We will have an authentication system to control security violations and other system other abuses on the system.
-We decided upon a logging system on administrative actions to better manage potential conflicts on administrative action.
-Input verification with error handling on json (server response).
+It is a Model-View-Controller (MVC) framework, with clear separation of concerns between the presentation (web) layer, web services and database
 
+It emphasizes well-known software engineering paradigms by focusing on convention over configuration and don't-repeat-yourself (DRY) principles, among others
+
+Because it brings a high level of functionality out-of-the-box, it accelerates the development of software applications and, thus, is considered agile-oriented
+
+Still concerning technological choices, AngularJS was chosen to fulfill the gap between server-side generated pages and the need to have a high degreen of interactivity on the project's pages, running on the browser. In order to better separate the DOM structure of the generated HTML pages from the functionality and interactivity provided by the Javascript code that will run on those pages, we decided a framework like AngularJS would be very relevant. As such, this framework will allow us to implement an MVC pattern on the client-side, with major benefits in terms of separation of concerns.
+
+We should also add that Security and Logging are also important parts of the architecture, and as such, will be considered in all layers of the implementation.
