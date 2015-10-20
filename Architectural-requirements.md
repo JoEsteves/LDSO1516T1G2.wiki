@@ -35,3 +35,11 @@ technological architecture, the main design decisions and technologies to be use
 ###Physical architecture
 
 ###Key design decisions
+
+Our initial design decisions were made upon choosing the right technologies. For a quick, responsive interface development, we chose Bootstrap. Enforcing this decision is the fact that we will not use a native mobile app - instead we will use a Web app.
+We chose Rails over Grails, since we want a MVC based framework, upon which we will stack other technologies like AngularJS. To support this decision is the fact that other than server requests we don’t have many asynchronous actions, and the requests itself should be simple and fast. To counter the need for heavy requests and asynchronous requests we will use promises and web workers.
+
+The database of our preference is PostgreSQL rather than MongoDB since we are more comfortable with relational databases and since our database needs fits PostgreSQL better.
+ 
+We will have an authentication system to control security violations and other abuses on the system.
+We decided upon a logging system on administrative actions to better manage potential conflicts on administrative action. We'll also have input verification with error handling on JSON (server response).
