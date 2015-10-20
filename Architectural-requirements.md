@@ -7,8 +7,7 @@ The  person  can  upload the  pic  using  our  web  app  or  when  it  gets  hom
 
 ###2. Technological architecture
 
-The  technologies  on  Table  1  where  chosen  for  two  main  reasons:  product  and
-development efficiency, by choosing the newest technologies in its stable versions.
+The technologies in Table 1 were chosen for two main reasons: product and development efficiency, by choosing the newest technologies in their stable versions
 
 
 |Technology    |Version |
@@ -101,4 +100,3 @@ A key design decision that was made while planning the implementation of this pr
 Still concerning technological choices, AngularJS was chosen to fulfill the gap between server-side generated pages and the need to have a high degreen of interactivity on the project's pages, running on the browser. In order to better separate the DOM structure of the generated HTML pages from the functionality and interactivity provided by the Javascript code that will run on those pages, we decided a framework like AngularJS would be very relevant. As such, this framework will allow us to implement an MVC pattern on the client-side, with major benefits in terms of separation of concerns.
 
 We should also add that Security and Logging are also important parts of the architecture, and as such, will be considered in all layers of the implementation.
-
