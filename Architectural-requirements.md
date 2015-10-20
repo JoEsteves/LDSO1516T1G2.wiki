@@ -42,7 +42,7 @@ Our systems is built on the Ruby on Rails framework. The data connection to the 
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/Logical%20Architecture.png)
 
-Image 1 - System’s logical architecture
+##### Image 1 - System’s logical architecture
 
 
 ###4. Physical architecture
@@ -57,7 +57,7 @@ We decided upon a logging system on administrative actions to better manage pote
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/Rails%20Dir.jpg)
 
-Image 2 - Directory Structure
+##### Image 2 - Directory Structure
 
 Now let’s explain the purpose of each directory:
 
@@ -93,7 +93,7 @@ vendor - Libraries provided by third-party vendors (such as security libraries o
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/Physical%20Architecture.png)
 
-Image 3 -   UML Deployment Diagram
+##### Image 3 -   UML Deployment Diagram
 
 
 ###5. Key design decisions
@@ -109,3 +109,4 @@ Because it brings a high level of functionality out-of-the-box, it accelerates t
 Still concerning technological choices, AngularJS was chosen to fulfill the gap between server-side generated pages and the need to have a high degreen of interactivity on the project's pages, running on the browser. In order to better separate the DOM structure of the generated HTML pages from the functionality and interactivity provided by the Javascript code that will run on those pages, we decided a framework like AngularJS would be very relevant. As such, this framework will allow us to implement an MVC pattern on the client-side, with major benefits in terms of separation of concerns.
 
 We should also add that Security and Logging are also important parts of the architecture, and as such, will be considered in all layers of the implementation.
+
