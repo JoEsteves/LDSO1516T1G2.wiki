@@ -3,8 +3,7 @@
 
 ###Team
 
-### Jo Esteves
-### Márcio Fonte
+##### Jo Esteves ##### Márcio Fonte
 ### Tiago Miranda
 ### Cristovão Rocha
 ### Ricardo Castro
