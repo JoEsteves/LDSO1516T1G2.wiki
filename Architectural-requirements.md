@@ -16,17 +16,13 @@ The  technologies  on  Table  1  where  chosen  for  two  main  reasons:  produc
 development efficiency, by choosing the newest technologies in its stable versions.
 
 
-|Technology
-|Version|
-| ------------- |:-------------:|
-Bootstrap	
-3.3.5
-Angular
-1.4.7
-PostgreSQL
-9.4.5
-Ruby on Rails
-4.2
+|Technology    |Version |
+| -------------|:------:|
+|Bootstrap     |3.3.5   |
+|Angular       |1.4.7   |
+|PostgreSQL    |9.4.5   |
+|Ruby on Rails |4.2     |
+
 
 ###Logical architecture
 
