@@ -3,5 +3,7 @@
 
 ###Team
 
-Jo Esteves
-Márcio
+Jo Esteve
+Márcio Fontes
+
+Ricardo Castro
