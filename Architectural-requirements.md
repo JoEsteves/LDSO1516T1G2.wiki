@@ -40,6 +40,7 @@ Table 1 - Technologies
 
 Our systems is built on the Ruby on Rails framework. The data connection to the PostgreSQL database is handled by this framework. Upon it we have the business model with the the functionalities grouped by function and by model. We use angular to develop the controllers and also jquery to handle the views.
 
+![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/Logical%20Architecture.png)
 
 Image 1 - System’s logical architecture
 
@@ -54,7 +55,7 @@ The database of our preference is PostgreSQL rather than MongoDB since we are mo
 We will have an authentication system to control security violations and other abuses on the system.
 We decided upon a logging system on administrative actions to better manage potential conflicts on administrative action. We'll also have input verification with error handling on JSON (server response).
 
-
+![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/Rails%20Dir.jpg)
 
 Image 2 - Directory Structure
 
@@ -90,6 +91,8 @@ doc - Ruby has a framework, called RubyDoc, that can automatically generate docu
 * **tmp** - Rails uses this directory to hold temporary files for intermediate processing.
 vendor - Libraries provided by third-party vendors (such as security libraries or database utilities beyond the basic Rails distribution) go here.
 
+![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/Physical%20Architecture.png)
+
 Image 3 -   UML Deployment Diagram
 
 
@@ -103,3 +106,4 @@ The database of our preference is PostgreSQL rather than MongoDB since we are mo
 We will have an authentication system to control security violations and other system other abuses on the system.
 We decided upon a logging system on administrative actions to better manage potential conflicts on administrative action.
 Input verification with error handling on json (server response).
+
