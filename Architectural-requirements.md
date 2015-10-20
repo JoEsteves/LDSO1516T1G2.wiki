@@ -94,12 +94,9 @@ vendor - Libraries provided by third-party vendors (such as security libraries o
 ###5. Key design decisions
 
 A key design decision that was made while planning the implementation of this project was to base the architecture on a proven web development framework. We chose Ruby on Rails for a number of reasons:
-
-It is a Model-View-Controller (MVC) framework, with clear separation of concerns between the presentation (web) layer, web services and database
-
-It emphasizes well-known software engineering paradigms by focusing on convention over configuration and don't-repeat-yourself (DRY) principles, among others
-
-Because it brings a high level of functionality out-of-the-box, it accelerates the development of software applications and, thus, is considered agile-oriented
+* It is a Model-View-Controller (MVC) framework, with clear separation of concerns between the presentation (web) layer, web services and database
+* It emphasizes well-known software engineering paradigms by focusing on convention over configuration and don't-repeat-yourself (DRY) principles, among others
+* Because it brings a high level of functionality out-of-the-box, it accelerates the development of software applications and, thus, is considered agile-oriented
 
 Still concerning technological choices, AngularJS was chosen to fulfill the gap between server-side generated pages and the need to have a high degreen of interactivity on the project's pages, running on the browser. In order to better separate the DOM structure of the generated HTML pages from the functionality and interactivity provided by the Javascript code that will run on those pages, we decided a framework like AngularJS would be very relevant. As such, this framework will allow us to implement an MVC pattern on the client-side, with major benefits in terms of separation of concerns.
 
