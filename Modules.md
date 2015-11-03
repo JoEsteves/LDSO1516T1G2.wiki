@@ -1,0 +1,15 @@
+On this section it's provided a list of the necessary modules and a description for each one of them.
+
+| Module | Description |
+|--------|--------|
+| **M01: Authentication and Profile** | Web resources associated with authentication and profile management, which includes the following system features: login / logout, recovery credentials, consult and edition of profile information. |
+| **M02: Registration** | Web resources associated with the users registration via Facebook (using features from **Module M08**) or by creating an account on CityFix. |
+| **M03: Ticketing Management** | Web resources associated with ticketing management (tickets uploading, updating and deletion, change current state, etc.). |
+| **M04: Voting** | Web resources associated with the tickets voting system. |
+| **M05: Ticketing Validation** | Web resources associated with the tickets validation, such as: forwarding the ticket to the corresponding entities, increase or decrease the ticket's owner reputation depending on the ticket's content (appropriate or inappropriate). |
+| **M06: Users Administration** | Web resources associated with the users administration, including: consultation and search of users, removal or blocking accounts and access details. |
+| **M07: Google Maps API Integration** | Web resources associated with the detection of the user's current location when uploading a ticket. |
+| **M08: Facebook API Integration** | Web resources associated with the authentication (**Module M01**) or users registration (**Module M02**) via Facebook. |
+| **M09: Search** | Web resources associated with searching public information, such as users, entities or tickets. |
+
+Table 1: Modules
