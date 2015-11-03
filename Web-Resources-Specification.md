@@ -1,4 +1,4 @@
-On this section it's presented an overview of the web resources which are organized in modules. The access permissions to those modules (user privileges) and the HTTP methods and JSON responses are also described.
+On this section it's presented an overview of the web resources which are organized in modules. The access permissions to those modules (user privileges) and the supported HTTP methods and corresponding JSON responses (if exist) are also described.
 
 ### 1. Architecture Overview 
 
