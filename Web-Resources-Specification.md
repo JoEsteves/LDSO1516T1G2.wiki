@@ -1,3 +1,5 @@
+On this section it's presented an overview of the web resources, organized in modules. The modules' permissions to the resources are also presented.
+
 ### 1. Architecture Overview 
 
 On this section it's provided a list of the necessary modules and a description for each one of them.
