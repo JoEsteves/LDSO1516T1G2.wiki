@@ -1,3 +1,5 @@
+### 1. Architecture Overview 
+
 On this section it's provided a list of the necessary modules and a description for each one of them.
 
 | Module | Description |
@@ -13,3 +15,15 @@ On this section it's provided a list of the necessary modules and a description 
 | **M09: Search** | Web resources associated with searching public information, such as users, entities or tickets. |
 
 Table 1: Modules
+
+### 2. Privileges
+
+| Identifier | Name | Description |
+|------------|------|-------------|
+| **PUB** | Public | Unprivileged user group |
+| **OWN** | Owner | Own user (owner or same user) |
+| **MOD**| Moderator | Moderator's group |
+| **ENT** | Entity | Entity's group |
+| **ADM** | Administrator | Administrators group |
+
+Table 2: Privileges
