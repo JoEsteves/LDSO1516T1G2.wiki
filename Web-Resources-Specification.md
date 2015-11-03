@@ -21,6 +21,8 @@ Table 1: Modules
 
 ### 2. Privileges
 
+On this section is defined the permissions used in the modules to establish the conditions of access to resources.
+
 | Identifier | Name | Description |
 |------------|------|-------------|
 | **PUB** | Public | Unprivileged user group |
