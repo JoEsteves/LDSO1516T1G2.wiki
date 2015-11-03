@@ -37,3 +37,4 @@ On this section is presented each of the features of all modules (the URL, HTTP 
 
 **R01: Login**
 
+TODO: Tables of web resources
