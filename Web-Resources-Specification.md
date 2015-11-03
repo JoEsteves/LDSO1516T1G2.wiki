@@ -51,9 +51,17 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **Response Body** | JSON101 |
 | **Permissions** | OWN |
 
-**R02: Logout**
+**R02: Logout Action**
 
-TODO: Logout web resource table
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/logout</code> |
+| **Description** | This web resource corresponds to an action. The user clicks on the logout button and, if success, redirects to the main page. If an error occurs the user is redirected to the tickets page with an error message. |
+| **Method** | POST |
+| **Request Body** | +logout: String |
+| **Redirects** | ... (success) |
+| | ... (error) |
+| **Permissions** | OWN |
 
 **R03: Recover Credentials**
 
