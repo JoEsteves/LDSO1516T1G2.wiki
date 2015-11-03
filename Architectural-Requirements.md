@@ -29,7 +29,7 @@ The technologies in Table 1 were chosen for two main reasons: product and develo
 
 ###3. Logical architecture
 
-Our systems is built on the Ruby on Rails framework. The data connection to the PostgreSQL database is handled by this framework. Upon it we have the business model with the the functionalities grouped by function and by model. We use angular to develop the controllers and also jquery to handle the views.
+Our systems is built on the Ruby on Rails framework. The data connection to the PostgreSQL database is handled by this framework. Upon it we have the business model with the the features grouped by function and by model. We'll use AngularJS to develop the controllers and also JQuery to handle the views.
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/Logical%20Architecture.png)
 
