@@ -32,3 +32,8 @@ Table 2: Privileges
 ### 3. Modules
 
 On this section is presented each of the features of all modules (the URL, HTTP methods, possible parameters, interfaces with the user - or JSON responses in the case of APIs).
+
+#### 3.1 M01: Authentication and Profile
+
+**R01: Login**
+
