@@ -1,4 +1,4 @@
-On this section it's presented an overview of the web resources, organized in modules. The modules' permissions (user privileges) to the resources are also presented.
+On this section it's presented an overview of the web resources which are organized in modules. The access permissions to those modules (user privileges) and the HTTP methods and JSON responses are also described.
 
 ### 1. Architecture Overview 
 
@@ -33,7 +33,7 @@ Table 2: Privileges
 
 ### 3. Modules
 
-On this section is presented each of the features of all modules (the URL, HTTP methods, possible parameters, interfaces with the user - or JSON responses in the case of APIs).
+On this section is presented each of the features for all modules (the URL, HTTP methods, possible parameters, user interfaces - or JSON responses in the case of APIs).
 
 #### 3.1 M01: Authentication and Profile
 
