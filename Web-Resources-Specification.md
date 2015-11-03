@@ -39,4 +39,36 @@ On this section is presented each of the features for all modules (the URL, HTTP
 
 **R01: Login**
 
-TODO: Tables of web resources
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/login</code> |
+| **Description** | This web resource corresponds to a view. The user fills the login form and, if success, receives a response and then redirects to the user profile. If an error occurs the user receives an error message and continues on the login page. |
+| **Method** | POST |
+| **Request Body** | +username: String |
+| | ?password: String |
+| **Response Body** | JSON101 |
+| **Permissions** | OWN |
+
+**R02: Logout**
+
+TODO: Logout web resource table
+
+**R03: Recover Credentials**
+
+TODO: Recover Credentials web resource table
+
+**R04: Reset Password**
+
+TODO: Reset Password web resource table
+
+#### 3.2 M02: Registration
+
+**R05: Sign Up Form**
+
+TODO: Sign Up Form web resource table
+
+**R06: Sign Up with Facebook**
+
+TODO: Sign Up with Facebook web resource table
+
+### 4. JSON/XML Types
