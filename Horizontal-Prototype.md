@@ -11,7 +11,7 @@ The interfaces are presented and described at the end of this section.
 
 ### 2. Overview
 
-A Sitemap is visual representation of the information space in order to help users understand where they can go. Sitemaps can provide such a visualization, offering a useful supplement to the primary navigation features on a website [Nielsen08]
+A Sitemap is visual representation of the information space in order to help users understand where they can go. Sitemaps can provide such a visualization, offering a useful supplement to the primary navigation features on a website [Nielsen08].
 
 ### 3. Interactions
 
