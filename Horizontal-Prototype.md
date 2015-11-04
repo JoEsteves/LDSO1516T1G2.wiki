@@ -9,6 +9,10 @@ The interfaces are presented and described at the end of this section.
 
 ### 1. Interface and General Principles
 
+The user interface of **CityFix** is a set of Web pages implemented using the last standards: HTML5, Javascript, CSS3 and AngularJS.
+
+On Figure 1 it's presented the Web pages layout that will be part of **CityFix**.
+
 ### 2. Overview
 
 A Sitemap is visual representation of the information space in order to help users understand where they can go. Sitemaps can provide such a visualization, offering a useful supplement to the primary navigation features on a website [Nielsen08].
