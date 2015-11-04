@@ -15,4 +15,12 @@ A Sitemap is visual representation of the information space in order to help use
 
 ### 3. Interactions
 
+On this section it's described the key interactions with the system to illustrate the sequence of steps associated with each of the identified usage scenarios.
+
+The presented Activity UML Diagrams (or flowcharts [Brown10]) describe how people complete their tasks, through a series of screens which collect or provide information to the user.
+
+These diagrams may not reveal all the interaction details but they should provide a complete experience oversight of its use to reach a particular goal.
+
 ### 4. Interfaces
+
+The presented interfaces describe the main content of the Web pages and their priority. Also, these interfaces help the development team to forecast the functionalities and behavior of the final product screens.
