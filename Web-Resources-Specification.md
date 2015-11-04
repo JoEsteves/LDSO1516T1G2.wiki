@@ -114,11 +114,41 @@ On this section is presented each of the features for all modules (the URL, HTTP
 
 #### 3.2 M02: Registration
 
-##### R05: Sign Up Form
+##### R07: Sign Up Form
 
-TODO: Sign Up Form web resource table
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/sign_up</code> |
+| **Description** | This web resource corresponds to a view. On this view is displayed a form where the user can register in the system. |
+| **Method** | GET |
+| **Permissions** | OWN |
 
-##### R06: Sign Up with Facebook
+##### R09: Sign Up Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/edit_profile</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature register a user in the system and, if successful, redirects the user to the Sign In page or, in case of failure, to the Sign Up form. |
+| **Method** | POST |
+| **Request Body** | +username: String |
+| | ?password: String |
+| | ?name: String |
+| | ?email: String |
+| **Redirects** | R01 (success) |
+| | R08 (error) |
+| **Permissions** | OWN |
+
+##### R08: Sign Up with Facebook Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/sign_up_fb</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature enables the user to sign up using a Facebook account. |
+| **Method** | POST |
+| **Request Body** | ...: ... |
+| **Redirects** | ... (success) |
+| | ... (error) |
+| **Permissions** | OWN |
 
 TODO: Sign Up with Facebook web resource table
 
