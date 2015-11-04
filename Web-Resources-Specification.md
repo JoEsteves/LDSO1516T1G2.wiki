@@ -39,7 +39,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
 
 #### 3.1 M01: Authentication and Profile
 
-**R01: Login**
+##### R01: Login
 
 | Title | Description |
 |------|-------------|
@@ -51,7 +51,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **Response Body** | JSON101 |
 | **Permissions** | OWN |
 
-**R02: Logout Action**
+##### R02: Logout Action
 
 | Title | Description |
 |------|-------------|
@@ -63,21 +63,62 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | | ... (error) |
 | **Permissions** | OWN |
 
-**R03: Recover Credentials**
+##### R03: Recover Credentials Action
 
-TODO: Recover Credentials web resource table
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/recover_credentials</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature sends an email with a link to the specified user with the procedures to recover its authentication credentials. After the email is sent, the user is redirected to the reset password page. |
+| **Method** | POST |
+| **Request Body** | +email: String |
+| **Redirects** | ... (success) |
+| | ... (error) |
+| **Permissions** | OWN |
 
-**R04: Reset Password**
+##### R04: Reset Password
 
-TODO: Reset Password web resource table
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/reset_password</code> |
+| **Description** | This web resource corresponds to a view. On this view is displayed a form where the user can type his new password (after clicking on the sent link by email). |
+| **Method** | GET |
+| **Request Body** | +token: String |
+| **Permissions** | OWN |
+
+##### R05: Reset Password Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/reset_password</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature resets the password of a certain user. |
+| **Method** | POST |
+| **Request Body** | +token: String |
+| | ?password: String |
+| **Redirects** | ... (success) |
+| | R04 (error) |
+| **Permissions** | OWN |
+
+##### R06: Edit Profile Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/edit_profile</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature changes the information about an user and, if successful, redirects the user to this own profile or, in case of failure, to the user edition form. |
+| **Method** | POST |
+| **Request Body** | +userID: Integer |
+| | ?name: String |
+| | ?email: String |
+| **Redirects** | ... (success) |
+| | ... (error) |
+| **Permissions** | OWN |
 
 #### 3.2 M02: Registration
 
-**R05: Sign Up Form**
+##### R05: Sign Up Form
 
 TODO: Sign Up Form web resource table
 
-**R06: Sign Up with Facebook**
+##### R06: Sign Up with Facebook
 
 TODO: Sign Up with Facebook web resource table
 
