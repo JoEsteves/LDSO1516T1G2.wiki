@@ -31,6 +31,7 @@ Since our Product Owner is not actually a person outside the Scrum Team, we face
 
 * Discuss aspects related with the database;
 * Discuss aspects related with Ruby on Rails configuration;
+* Discuss aspects related with the documentation;
 
 **What has been done**
 
@@ -53,6 +54,7 @@ Since our Product Owner is not actually a person outside the Scrum Team, we face
 
 * Discuss aspects related with Ruby on Rails configuration;
 * User Stories implementation and distribution of work;
+* Discuss aspects related with the documentation;
 * Discuss technologies like AngularJS;
 
 **What has been done**
@@ -68,5 +70,30 @@ Since our Product Owner is not actually a person outside the Scrum Team, we face
 **What has been decided**
 
 * Design the necessary database relations to ensure the intended US are implemented;
-* Design the layout and 
+* Design the necessary layout;
 * Implement Login and Logout features and, if possible, other important User Stories to the Product Owner;
+* Document the necessary web resources;
+
+### 4. SR04
+
+**Subject(s)**
+
+* Discuss the current work situation;
+* User Stories implementation and distribution of work;
+* Discuss technologies like AngularJS;
+
+**What has been done**
+
+* Description of some modules and privileges;
+* Ruby on Rails configuration;
+* Ruby on Rails testing examples;
+
+**What has been left to do**
+
+* Login and Logout features due to some problems configurating Rails;
+
+**What has been decided**
+
+* Implement Login and Logout features;
+* Implement Register feature;
+* Keep implementing the layout;
