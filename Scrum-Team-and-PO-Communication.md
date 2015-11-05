@@ -2,7 +2,7 @@
 
 Since our Product Owner belongs to the Scrum Team the meetings were far easier, however, far more demanding and in some cases quite confusing, i.e, we've debated too much about features and how to implement them. This created far more difficulties than to have a Product Owner who tells us *what he really wants*, which (perhaps) would facilitate the process instead of rambling on the idea for quite some time. 
 
-### C01
+### 1. C01
 
 **Subject(s)**
 
@@ -24,7 +24,7 @@ Nothing to report.
 * Some changes must be done to the User Stories;
 * Still a lot to do connecting the different technologies;
 
-### C02
+### 2. C02
 
 **Subject(s)**
 
@@ -49,7 +49,7 @@ Nothing to report.
 * Start testing technologies examples;
 * Describe the possible modules and privileges based on the Actors;
 
-### C03
+### 3. C03
 
 **Subject(s)**
 
