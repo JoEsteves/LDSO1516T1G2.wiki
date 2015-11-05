@@ -239,7 +239,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **Method** | GET |
 | **Permissions** | OWN|
 
-#### 3.5 M04: Ticketing Voting and Validation
+#### 3.4 M04: Ticketing Voting and Validation
 
 ##### R17: List Tickets (Moderator View)
 
@@ -283,7 +283,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | | points: Integer |
 | **Permissions** | MOD |
 
-#### 3.6 M05: Users Administration
+#### 3.5 M05: Users Administration
 
 ##### R21: List Users
 
@@ -316,12 +316,12 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | | 404 Not Found |
 | **Permissions** | ADM |
 
-#### 3.7 M06: Entities
+#### 3.6 M06: Entities
 
-#### 3.8 M07: Google Maps API Integration
+#### 3.7 M07: Google Maps API Integration
 
-#### 3.9 M08: Facebook API Integration
+#### 3.8 M08: Facebook API Integration
 
-#### 3.10 M09: Search
+#### 3.9 M09: Search
 
 ### 4. JSON/XML Types
