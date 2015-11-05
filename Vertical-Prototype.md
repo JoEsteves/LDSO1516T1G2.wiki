@@ -2,7 +2,7 @@ On this section it's presented the Vertical Prototype which includes the impleme
 
 **Important note**
 
-Since the Rails configuration and integration took a lot of unnexpected time due to our inexperience with this framework, we've separated the interfaces and Rails for this iteration (1). We look forward to connect them and implement all the delayed features on the next iteration (2).
+Since the Rails configuration and integration took a lot of unexpected time due to our inexperience with this framework, we've separated the interfaces and Rails for this iteration (1). We look forward to connect them and implement all the delayed features on the next iteration (2).
 
 ### 1. Module M01: Authentication and Profile 
 
