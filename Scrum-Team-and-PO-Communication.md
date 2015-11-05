@@ -54,7 +54,7 @@ Nothing to report.
 
 **Changes**
 
-* Start first with Ruby and Rails integration;
+* Team must start first with Ruby and Rails integration;
 * After configuring Ruby and Rails, start implementing Login and Logout features;
 
 **Work Aspects**
