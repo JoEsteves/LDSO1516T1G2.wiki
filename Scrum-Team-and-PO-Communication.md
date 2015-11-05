@@ -1,3 +1,7 @@
+**Important note**
+
+Since our Product Owner belongs to the Scrum Team the meetings were far easier, however, far more demanding and in some cases quite confusing, i.e, we've debated too much about features and how to implement them since we're all in this together, rather than have a Product Owner who tells us *what he really wants* which (perhaps) would facilitate the process instead of rambling on the idea. 
+
 ### C01
 
 **Subject(s)**
@@ -67,13 +71,3 @@ Nothing to report.
 * Ruby and Rails has a high priority status;
 * Login and Logout features must be done after configuring Ruby and Rails correctly;
 * Other specifications are on the right track;
-
-### C04
-
-**Subject(s)**
-
-**Changes**
-
-**Work Aspects**
-
-**Meeting Conclusions**
