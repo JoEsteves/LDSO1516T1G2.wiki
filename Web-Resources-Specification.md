@@ -301,7 +301,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **URL** | <code>/app/view/user</code> |
 | **Description** | This web resource corresponds to a view. On this view is displayed the information concerning a certain user. |
 | **Method** | GET |
-| **Parameters | userID: Integer |
+| **Parameters** | userID: Integer |
 | **Permissions** | ADM, OWN, PUB |
 
 #### 3.7 M06: Entities
