@@ -304,6 +304,18 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **Parameters** | +userID: Integer |
 | **Permissions** | ADM, OWN, PUB |
 
+##### R23: Remove User
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/remove_user</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case it removes an user from the system and the response is represented using HTTP codes. |
+| **Method** | POST |
+| **Request Body** | userID: Integer |
+| **Returns** | 200 OK |
+| | 404 Not Found |
+| **Permissions** | ADM |
+
 #### 3.7 M06: Entities
 
 #### 3.8 M07: Google Maps API Integration
