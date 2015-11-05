@@ -164,6 +164,75 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | UI | ... |
 | **Permissions** | PUB (limited info) or OWN (detailed info) |
 
+##### R11: Add Ticket
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/add_ticket</code> |
+| **Description** | This web resource corresponds to a view. On this view is displayed a form where the user can add a ticket to the system. |
+| **Method** | GET |
+| **Permissions** | OWN |
+
+##### R12: Add Ticket Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/add_ticket</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature registers a new ticket in the system. |
+| **Method** | POST |
+| **Request Body** | title: String |
+| | categoryID: Integer  |
+| | description: Text |
+| | entitiesIDs: Array |
+| | statusID: Integer |
+| | location: String |
+| | images: Array |
+| **Redirects** | ... (success) |
+| | ... (error) |
+| **Permissions** | OWN |
+
+##### R13: Edit Ticket
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/edit_ticket</code> |
+| **Description** | This web resource corresponds to a view. On this view is displayed a form where the user can edit a ticket. |
+| **Method** | GET |
+| **Parameters** | +ticketID: Integer (optional) |
+| **Permissions** | OWN |
+
+##### R14: Edit Ticket Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/edit_ticket</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature updates a ticket. |
+| **Method** | POST |
+| **Request Body** | title: String |
+| | categoryID: Integer  |
+| | description: Text |
+| | entitiesIDs: Array |
+| | statusID: Integer |
+| | location: String |
+| | images: Array |
+| **Redirects** | ... (success) |
+| | ... (error) |
+| **Permissions** | OWN |
+
+##### R15: Remove Ticket Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/remove_ticket</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case it removes a ticket from the system and the response is represented using HTTP codes. |
+| **Method** | POST |
+| **Request Body** | ticketID: Integer |
+| **Returns** | 200 OK |
+| | 404 Not Found |
+| **Permissions** | OWN |
+
+#### 3.4 M04: Voting
+
 ##### R11: Vote on Ticket Action
 
 | Title | Description |
@@ -175,5 +244,17 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | | userID: Integer |
 | | option: Integer |
 | **Permissions** | OWN |
+
+#### 3.5 M05: Ticketing Validation
+
+#### 3.6 M06: Users Administration
+
+#### 3.7 M07: Entities
+
+#### 3.8 M08: Google Maps API Integration
+
+#### 3.9 M09: Facebook API Integration
+
+#### 3.10 M010: Search
 
 ### 4. JSON/XML Types
