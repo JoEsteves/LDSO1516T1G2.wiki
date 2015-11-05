@@ -285,6 +285,25 @@ On this section is presented each of the features for all modules (the URL, HTTP
 
 #### 3.6 M05: Users Administration
 
+##### R21: List Users
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/users</code> |
+| **Description** | This web resource corresponds to a view. On this view is displayed the list of users and their relevant information. This view may be different depending on the user privileges. |
+| **Method** | GET |
+| **Permissions** | ADM, OWN, PUB |
+
+##### R22: View User
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/user</code> |
+| **Description** | This web resource corresponds to a view. On this view is displayed the information concerning a certain user. |
+| **Method** | GET |
+| **Parameters | userID: Integer |
+| **Permissions** | ADM, OWN, PUB |
+
 #### 3.7 M06: Entities
 
 #### 3.8 M07: Google Maps API Integration
