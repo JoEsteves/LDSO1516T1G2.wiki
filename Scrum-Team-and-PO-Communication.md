@@ -30,7 +30,8 @@ Nothing to report.
 
 **Changes**
 
-Nothing to report.
+* User Stories changed since the last meeting;
+* System architecture fully done (according to last meeting);
 
 **Work Aspects**
 
