@@ -123,7 +123,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **Method** | GET |
 | **Permissions** | OWN |
 
-##### R09: Sign Up Action
+##### R08: Sign Up Action
 
 | Title | Description |
 |------|-------------|
@@ -138,7 +138,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | | R08 (error) |
 | **Permissions** | OWN |
 
-##### R08: Sign Up with Facebook Action
+##### R09: Sign Up with Facebook Action
 
 | Title | Description |
 |------|-------------|
@@ -149,5 +149,19 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **Redirects** | ... (success) |
 | | ... (error) |
 | **Permissions** | OWN |
+
+#### M03: Ticketing Management
+
+##### R07: List Ticket(s)
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/tickets</code> |
+| **Description** | This web resource corresponds to a view. On this view is displayed a list of tickets and when a user clicks in one of them, it pops up a window with the corresponding ticket information. If the request is specified a **ticketID** then that ticket information will appear. Otherwise it will be a list of tickets.|
+| **Method** | GET |
+| **Parameters** | +ticketID: Integer (optional) |
+| AJAX Calls | ... | 
+| UI | ... |
+| **Permissions** | PUB (limited info) or OWN (detailed info) |
 
 ### 4. JSON/XML Types
