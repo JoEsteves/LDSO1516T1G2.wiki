@@ -150,6 +150,4 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | | ... (error) |
 | **Permissions** | OWN |
 
-TODO: Sign Up with Facebook web resource table
-
 ### 4. JSON/XML Types
