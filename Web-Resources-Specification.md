@@ -150,9 +150,9 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | | ... (error) |
 | **Permissions** | OWN |
 
-#### M03: Ticketing Management
+#### 3.3 M03: Ticketing Management
 
-##### R07: List Ticket(s)
+##### R10: List Ticket(s)
 
 | Title | Description |
 |------|-------------|
@@ -163,5 +163,17 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | AJAX Calls | ... | 
 | UI | ... |
 | **Permissions** | PUB (limited info) or OWN (detailed info) |
+
+##### R11: Vote on Ticket Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/vote_ticket</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system. In this case, this web feature enables the user to vote on a ticket. |
+| **Method** | POST |
+| **Request Body** | ticketID: Integer |
+| | userID: Integer |
+| | option: Integer |
+| **Permissions** | OWN |
 
 ### 4. JSON/XML Types
