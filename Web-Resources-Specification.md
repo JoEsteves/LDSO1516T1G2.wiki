@@ -9,13 +9,12 @@ On this section it's provided a list of the necessary modules and a description 
 | **M01: Authentication and Profile** | Web resources associated with authentication and profile management, which includes the following system features: login / logout, recovery credentials, consult and edition of profile information. |
 | **M02: Registration** | Web resources associated with the users registration via Facebook (using features from **Module M08**) or by creating an account on CityFix. |
 | **M03: Ticketing Management** | Web resources associated with ticketing management (tickets uploading, updating and deletion, change current state, etc.). |
-| **M04: Voting** | Web resources associated with the tickets voting system. |
-| **M05: Ticketing Validation** | Web resources associated with the tickets validation, such as: forwarding the ticket to the corresponding entities, increase or decrease the ticket's owner reputation depending on the ticket's content (appropriate or inappropriate). |
-| **M06: Users Administration** | Web resources associated with the users administration, including: consultation and search of users, removal or blocking accounts and access details. |
-| **M07: Entities** | Web resources associated with problems solving by entities, such as: receiving notifications of new tickets and manage them (change their current state, close the ticket, etc.). | 
-| **M08: Google Maps API Integration** | Web resources associated with the detection of the user's current location when uploading a ticket. |
-| **M09: Facebook API Integration** | Web resources associated with the authentication (**Module M01**) or users registration (**Module M02**) via Facebook. |
-| **M010: Search** | Web resources associated with searching public information, such as users, entities or tickets. |
+| **M04: Ticketing Voting and Validation** | Web resources associated with the tickets voting system and validation, such as: forwarding the ticket to the corresponding entities, increase or decrease the ticket's owner reputation depending on the ticket's content (appropriate or inappropriate). |
+| **M05: Users Administration** | Web resources associated with the users administration, including: consultation and search of users, removal or blocking accounts and access details. |
+| **M06: Entities** | Web resources associated with problems solving by entities, such as: receiving notifications of new tickets and manage them (change their current state, close the ticket, etc.). | 
+| **M07: Google Maps API Integration** | Web resources associated with the detection of the user's current location when uploading a ticket. |
+| **M08: Facebook API Integration** | Web resources associated with the authentication (**Module M01**) or users registration (**Module M02**) via Facebook. |
+| **M09: Search** | Web resources associated with searching public information, such as users, entities or tickets. |
 
 Table 1: Modules
 
@@ -231,7 +230,16 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | | 404 Not Found |
 | **Permissions** | OWN |
 
-#### 3.4 M04: Voting
+##### R16: My Tickets
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/my_tickets</code> |
+| **Description** | This web resource corresponds to a view. On this view is displayed a list of tickets which belong to the logged user. |
+| **Method** | GET |
+| **Permissions** | OWN |
+
+#### 3.5 M04: Ticketing Voting and Validation
 
 ##### R11: Vote on Ticket Action
 
@@ -245,16 +253,14 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | | option: Integer |
 | **Permissions** | OWN |
 
-#### 3.5 M05: Ticketing Validation
+#### 3.6 M05: Users Administration
 
-#### 3.6 M06: Users Administration
+#### 3.7 M06: Entities
 
-#### 3.7 M07: Entities
+#### 3.8 M07: Google Maps API Integration
 
-#### 3.8 M08: Google Maps API Integration
+#### 3.9 M08: Facebook API Integration
 
-#### 3.9 M09: Facebook API Integration
-
-#### 3.10 M010: Search
+#### 3.10 M09: Search
 
 ### 4. JSON/XML Types
