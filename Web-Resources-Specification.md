@@ -237,11 +237,20 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **URL** | <code>/app/view/my_tickets</code> |
 | **Description** | This web resource corresponds to a view. On this view is displayed a list of tickets which belong to the logged user. |
 | **Method** | GET |
-| **Permissions** | OWN |
+| **Permissions** | OWN|
 
 #### 3.5 M04: Ticketing Voting and Validation
 
-##### R11: Vote on Ticket Action
+##### R17: List Tickets (Moderator View)
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/tickets_mod</code> |
+| **Description** | This web resource corresponds to a view. On this view is displayed a list of tickets for the moderator to validate (if necessary) and increase or decrease users reputation. |
+| **Method** | GET |
+| **Permissions** | MOD|
+
+##### R18: Vote on Ticket Action
 
 | Title | Description |
 |------|-------------|
@@ -252,6 +261,27 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | | userID: Integer |
 | | option: Integer |
 | **Permissions** | OWN |
+
+##### R19: Validate Ticket Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/validate_ticket</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system. In this case, this web feature enables the moderator to validate a ticket (when some doubts arise). |
+| **Method** | POST |
+| **Request Body** | ticketID: Integer |
+| **Permissions** | MOD |
+
+##### R20: Increase / Decrease Reputation Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/reputation</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system. In this case, this web feature enables the moderator increase or decrease an user's reputation based on his published tickets (appropriate or inappropriate). |
+| **Method** | POST |
+| **Request Body** | userID: Integer |
+| | points: Integer |
+| **Permissions** | MOD |
 
 #### 3.6 M05: Users Administration
 
