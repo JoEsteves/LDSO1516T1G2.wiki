@@ -318,6 +318,52 @@ On this section is presented each of the features for all modules (the URL, HTTP
 
 #### 3.6 M06: Entities
 
+##### R24: List Entities
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/entities</code> |
+| **Description** | This web resource corresponds to a view. On this view is displayed the list of entities and their relevant information. |
+| **Method** | GET |
+| **Permissions** | OWN, PUB |
+
+##### R25: Edit Entity Form
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/view/entities</code> |
+| **Description** | This web resource corresponds to a view. On this view is displayed the edition form for a certain entity and its corresponding information. |
+| **Method** | GET |
+| **Parameters** | entityID: Integer |
+| **Permissions** | ENT |
+
+##### R26: Edit Entity Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/edit_entity</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature changes the information about an entity and, if successful, redirects to the entity profile or, in case of failure, to the edit entity form. |
+| **Method** | POST |
+| **Request Body** | +entityID: Integer |
+| | ?name: String |
+| | ?categoryID: Integer |
+| | ?photo: File |
+| **Redirects** | ... (success) |
+| | ... (error) |
+| **Permissions** | ENT |
+
+##### R26: Edit Entity Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/remove_entity</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature removes an entity from the system. |
+| **Method** | POST |
+| **Request Body** | +entityID: Integer |
+| **Redirects** | ... (success) |
+| | ... (error) |
+| **Permissions** | ADM |
+
 #### 3.7 M07: Google Maps API Integration
 
 #### 3.8 M08: Facebook API Integration
