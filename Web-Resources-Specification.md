@@ -373,10 +373,22 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **URL** | <code>/app/action/gmaps</code> |
 | **Description** | This web resource corresponds to an action. This allows the system to get information about a certain location using Google Maps API. |
 | **Method** | GET |
-| **Parameters** | location: String |
+| **Parameters** | +location: String |
 | **Permissions** | OWN |
 
 #### 3.8 M08: Facebook API Integration
+
+##### R29: Facebook Register Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/fb_register</code> |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature registers a user using his Facebook account. |
+| **Method** | POST |
+| **Request Body** | +fbSessionID: Integer |
+| **Redirects** | ... (success) |
+| | ... (error) |
+| **Permissions** | OWN |
 
 #### 3.9 M09: Search
 
