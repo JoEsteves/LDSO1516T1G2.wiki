@@ -400,7 +400,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **Description** | This web resource allows the user to search for tickets. |
 | **Method** | GET |
 | **Parameters** | +ticket_title: String |
-| **Response Body** | JSON1001 |
+| **Response Body** | JSON901 |
 | **Permissions** | PUB, OWN |
 
 ##### R31: Search Users
@@ -411,7 +411,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **Description** | This web resource allows an user to search for other users. |
 | **Method** | GET |
 | **Parameters** | +username: String |
-| **Response Body** | JSON1002 |
+| **Response Body** | JSON902 |
 | **Permissions** | PUB, OWN |
 
 ##### R32: Search Entities
@@ -422,7 +422,56 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **Description** | This web resource allows an user to search for entities. |
 | **Method** | GET |
 | **Parameters** | +entity_name: String |
-| **Response Body** | JSON1003 |
+| **Response Body** | JSON903 |
 | **Permissions** | PUB, OWN |
 
 ### 4. JSON/XML Types
+
+#### JSON901: Search Tickets: {tickets}[]
+
+```js
+{ 
+   "tickets": [
+      {
+         "ticketID": 1,
+         "title": "There's a hole in the way",
+         "category": "Road Problems",
+         "description": "Please cover this hole.",
+         "status": "Active",
+         "location": "Disaster Street, 666",
+         "user": "Peter Parker"
+      }
+   ]
+}
+```
+
+#### JSON902: Search Users: {users}[]
+
+```js
+{ 
+   "users": [
+      {
+         "userID": 1,
+         "username": "holebreaker",
+         "name": "Peter Parker",
+         "email": "peterparker@gmail.com",
+         "User Type": "Moderator"
+      }
+   ]
+}
+```
+
+#### JSON903: Search Entities: {entities}[]
+
+```js
+{ 
+   "entities": [
+      {
+         "entityID": 1,
+         "name": "Hole Covers, Lda.",
+         "category": "Road Problems",
+         "email": "info@holecovers.com",
+      }
+   ]
+}
+```
