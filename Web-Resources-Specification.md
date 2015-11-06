@@ -427,6 +427,19 @@ On this section is presented each of the features for all modules (the URL, HTTP
 
 ### 4. JSON/XML Types
 
+#### JSON101: Login: {result}[]
+
+```js
+{ 
+   "result": [
+      {
+         "value": "true",
+         "url": "app/view/profile",
+      }
+   ]
+}
+```
+
 #### JSON901: Search Tickets: {tickets}[]
 
 ```js
