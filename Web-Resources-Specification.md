@@ -366,6 +366,16 @@ On this section is presented each of the features for all modules (the URL, HTTP
 
 #### 3.7 M07: Google Maps API Integration
 
+##### R28: Google Maps Location Action
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/action/gmaps</code> |
+| **Description** | This web resource corresponds to an action. This allows the system to get information about a certain location using Google Maps API. |
+| **Method** | GET |
+| **Parameters** | location: String |
+| **Permissions** | OWN |
+
 #### 3.8 M08: Facebook API Integration
 
 #### 3.9 M09: Search
