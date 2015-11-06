@@ -352,7 +352,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | | ... (error) |
 | **Permissions** | ENT |
 
-##### R27: Edit Entity Action
+##### R27: Remove Entity Action
 
 | Title | Description |
 |------|-------------|
