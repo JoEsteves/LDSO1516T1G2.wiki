@@ -382,7 +382,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
 
 | Title | Description |
 |------|-------------|
-| **URL** | <code>/app/action/fb_register</code> |
+| **URL** | <code>/app/api/fb_register</code> |
 | **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature gets relevant data about an user using his Facebook account. |
 | **Method** | POST |
 | **Request Body** | +fbSessionID: Integer |
@@ -391,5 +391,16 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **Permissions** | OWN |
 
 #### 3.9 M09: Search
+
+##### R30: Search Tickets
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/api/search_tickets</code> |
+| **Description** | This web resource allows the user to search for tickets. |
+| **Method** | GET |
+| **Parameters** | +ticket_title: String |
+| **Response Body** | JSON 1001 |
+| **Permissions** | PUB, OWN |
 
 ### 4. JSON/XML Types
