@@ -378,12 +378,12 @@ On this section is presented each of the features for all modules (the URL, HTTP
 
 #### 3.8 M08: Facebook API Integration
 
-##### R29: Facebook Register Action
+##### R29: Facebook Get User Data Action
 
 | Title | Description |
 |------|-------------|
 | **URL** | <code>/app/action/fb_register</code> |
-| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature registers a user using his Facebook account. |
+| **Description** | This web resource corresponds to an action, i.e perform changes to the information system and in the end there is a redirection to another web resource. In this case, this web feature gets relevant data about an user using his Facebook account. |
 | **Method** | POST |
 | **Request Body** | +fbSessionID: Integer |
 | **Redirects** | ... (success) |
