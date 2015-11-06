@@ -400,7 +400,29 @@ On this section is presented each of the features for all modules (the URL, HTTP
 | **Description** | This web resource allows the user to search for tickets. |
 | **Method** | GET |
 | **Parameters** | +ticket_title: String |
-| **Response Body** | JSON 1001 |
+| **Response Body** | JSON1001 |
+| **Permissions** | PUB, OWN |
+
+##### R31: Search Users
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/api/search_users</code> |
+| **Description** | This web resource allows an user to search for other users. |
+| **Method** | GET |
+| **Parameters** | +username: String |
+| **Response Body** | JSON1002 |
+| **Permissions** | PUB, OWN |
+
+##### R32: Search Entities
+
+| Title | Description |
+|------|-------------|
+| **URL** | <code>/app/api/search_entities</code> |
+| **Description** | This web resource allows an user to search for entities. |
+| **Method** | GET |
+| **Parameters** | +entity_name: String |
+| **Response Body** | JSON1003 |
 | **Permissions** | PUB, OWN |
 
 ### 4. JSON/XML Types
