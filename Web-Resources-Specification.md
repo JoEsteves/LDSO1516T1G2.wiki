@@ -470,7 +470,7 @@ On this section is presented each of the features for all modules (the URL, HTTP
          "entityID": 1,
          "name": "Hole Covers, Lda.",
          "category": "Road Problems",
-         "email": "info@holecovers.com",
+         "email": "info@holecovers.com"
       }
    ]
 }
