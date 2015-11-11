@@ -15,13 +15,13 @@ On Figure 1 it's presented the Web pages layout that will be part of **CityFix**
 
 ### 2. Overview
 
-A Sitemap is visual representation of the information space in order to help users understand where they can go. Sitemaps can provide such a visualization, offering a useful supplement to the primary navigation features on a website [Nielsen08].
+A Sitemap is visual representation of the information space in order to help users understand where they can go. Sitemaps can provide such a visualization, offering a useful supplement to the primary navigation features on a website <a href = "https://github.com/JoEsteves/LDSO1516T1G2/wiki/M.-Bibliography">[Nielsen08]</a>.
 
 ### 3. Interactions
 
 On this section it's described the key interactions with the system to illustrate the sequence of steps associated with each of the identified usage scenarios.
 
-The presented Activity UML Diagrams (or flowcharts [Brown10]) describe how people complete their tasks, through a series of screens which collect or provide information to the user.
+The presented Activity UML Diagrams (or flowcharts <a href = "https://github.com/JoEsteves/LDSO1516T1G2/wiki/M.-Bibliography">[Brown10]</a>) describe how people complete their tasks, through a series of screens which collect or provide information to the user.
 
 These diagrams may not reveal all the interaction details but they should provide a complete experience oversight of its use to reach a particular goal.
 
