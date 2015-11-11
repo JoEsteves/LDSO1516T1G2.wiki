@@ -6,4 +6,5 @@
 | Cohn04 | Mike Cohn, User Stories Applied: For Agile Software Development, Addison-Wesley Professional, 3rd Edition, 2004, ISBN: 978-0-321-20568-1 |
 | Raymond04 | Raymond, E. S., & Landley, R. W., The Art of Unix Usability, Pearson Education, Inc., 2004 |
 | Robinson08 | Robinson, S. (2008), Conceptual Modelling for Simulation Part I: Definition and Requirements. Journal of the Operational Research Society, 59 (3): 278-290. |
+| Shasha92 | Shasha, D. (1992), Database Tuning - A Principled Approach, Prentice-Hall, 978-0132052467 |
 | ScrumInst15 | International Scrum Institute, *The Scrum Product Log*. Available at: :link:  http://www.scrum-institute.org/The_Scrum_Product_Backlog.php [Accessed Oct. 2015] |
