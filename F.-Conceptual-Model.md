@@ -2,7 +2,8 @@ On this section it's presented the conceptual model for the project CityFix, as 
 
 ### 1. UML Class Diagram
 
-Conceptual modeling is the abstraction of a simulation model from the part of the real world it is representing (“the real system”) [Robinson08]. The Figure 1 represents the conceptual model for this project.
+Conceptual modeling is the abstraction of a simulation model from the part of the real world it is representing (“the real system”) [Robinson08]. 
+After collecting the User Stories and all the necessary requirements, we achieved the following conceptual model, represented on Figure 1:
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/UML%20Class%20Diagram.png)
 
