@@ -17,6 +17,8 @@ On Figure 1 it's presented the Web pages layout that will be part of **CityFix**
 
 A Sitemap is visual representation of the information space in order to help users understand where they can go. Sitemaps can provide such a visualization, offering a useful supplement to the primary navigation features on a website <a href = "https://github.com/JoEsteves/LDSO1516T1G2/wiki/M.-Bibliography">[Nielsen08]</a>.
 
+![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/Sitemap%20Diagram.png)
+
 ### 3. Interactions
 
 On this section it's described the key interactions with the system to illustrate the sequence of steps associated with each of the identified usage scenarios.
