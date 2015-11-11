@@ -8,3 +8,7 @@ After collecting the User Stories and all the necessary requirements, we achieve
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/UML%20Class%20Diagram.png)
 
 Figure 1: Conceptual Model
+
+### 2. Rules and Constraints
+
+On this section it's presented the business rules and other constraints related with the diagram.
