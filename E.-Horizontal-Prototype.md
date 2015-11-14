@@ -35,6 +35,10 @@ These diagrams may not reveal all the interaction details but they should provid
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_sign_up.png)
 
+#### 3.3 Scenario 3: Add Ticket
+
+![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_add_ticket.png)
+
 ### 4. Interfaces
 
 The presented interfaces describe the main content of the Web pages and their priority. Also, these interfaces help the development team to forecast the functionalities and behavior of the final product screens.
