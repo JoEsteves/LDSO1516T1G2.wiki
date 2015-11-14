@@ -47,6 +47,12 @@ Figure 4: Sign Up Scenario
 
 Figure 5: Add Ticket Scenario
 
+#### 3.4 Scenario 4: Edit Ticket
+
+![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_edit_ticket.png)
+
+Figure 6: Edit Ticket Scenario
+
 ### 4. Interfaces
 
 The presented interfaces describe the main content of the Web pages and their priority. Also, these interfaces help the development team to forecast the functionalities and behavior of the final product screens.
