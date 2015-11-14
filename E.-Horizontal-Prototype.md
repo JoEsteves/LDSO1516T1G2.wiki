@@ -27,6 +27,10 @@ The presented Activity UML Diagrams (or flowcharts <a href = "https://github.com
 
 These diagrams may not reveal all the interaction details but they should provide a complete experience oversight of its use to reach a particular goal.
 
+#### 3.1 Scenario 1: Sign In
+
+![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_sign_in.png)
+
 ### 4. Interfaces
 
 The presented interfaces describe the main content of the Web pages and their priority. Also, these interfaces help the development team to forecast the functionalities and behavior of the final product screens.
