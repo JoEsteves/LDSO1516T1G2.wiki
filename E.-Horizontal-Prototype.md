@@ -19,6 +19,8 @@ A Sitemap is visual representation of the information space in order to help use
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/Sitemap%20Diagram.png)
 
+Figure 2: Sitemap
+
 ### 3. Interactions
 
 On this section it's described the key interactions with the system to illustrate the sequence of steps associated with each of the identified usage scenarios.
@@ -31,13 +33,19 @@ These diagrams may not reveal all the interaction details but they should provid
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_sign_in.png)
 
+Figure 3: Sign In Scenario
+
 #### 3.2 Scenario 2: Sign Up
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_sign_up.png)
 
+Figure 4: Sign Up Scenario
+
 #### 3.3 Scenario 3: Add Ticket
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_add_ticket.png)
+
+Figure 5: Add Ticket Scenario
 
 ### 4. Interfaces
 
