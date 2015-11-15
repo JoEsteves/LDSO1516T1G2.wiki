@@ -69,6 +69,8 @@ Figure 8: Suggest Ticket Scenario
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_vote.png)
 
+Figure 9: Vote Scenario
+
 ### 4. Interfaces
 
 The presented interfaces describe the main content of the Web pages and their priority. Also, these interfaces help the development team to forecast the functionalities and behavior of the final product screens.
