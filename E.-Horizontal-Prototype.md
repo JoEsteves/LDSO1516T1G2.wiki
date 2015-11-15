@@ -77,6 +77,11 @@ Figure 9: Vote Scenario
 
 Figure 10: Remove Ticket Scenario
 
+#### 3.9 Scenario 9: Search
+
+![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_search.png)
+
+Figure 11: Search Scenario
 ### 4. Interfaces
 
 The presented interfaces describe the main content of the Web pages and their priority. Also, these interfaces help the development team to forecast the functionalities and behavior of the final product screens.
