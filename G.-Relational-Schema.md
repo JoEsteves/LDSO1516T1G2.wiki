@@ -17,7 +17,7 @@ Table 1: Relational Schema compact notation
 
 #### 1.1 Physical Data Model
 
-On Figure 1, it's presented the Relational Schema through a Physical Data Model generated using StarUML.
+On Figure 1, it's presented the Relational Schema through a Physical Data Model obtained from the <a href = "https://github.com/JoEsteves/LDSO1516T1G2/wiki/F.-Conceptual-Model">Conceptual Model</a>.
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/Relational%20Schema.png)
 
