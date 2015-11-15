@@ -15,9 +15,25 @@ Relational schemas can also be specified using the following compact notation:
 
 Table 1: Relational Schema compact notation
 
+#### 1.1 Physical Data Model
+
+Figure 1: Physical Data Model
+
+#### 1.2 Attributes Domains
+
+#### 1.3 Tuple CHECKs
+
 ### 2. Normalization
 
 Data normalization is a process in which data attributes within a data model are organized to increase the cohesion of entity types. In other words, the goal of data normalization is to reduce and even eliminate data redundancy <a href = "https://github.com/JoEsteves/LDSO1516T1G2/wiki/M.-Bibliography">[Ambler13]</a>.
+
+#### 2.1 Functional Dependencies
+
+#### 2.2 Boyce-Codd Normal Form (BCNF)
+
+```
+A relation is in BCNF if for every non-trivial FD X → A, X is a superkey.
+```
 
 ### 3. Schema Tuning
 
