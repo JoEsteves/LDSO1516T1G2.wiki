@@ -17,6 +17,10 @@ Table 1: Relational Schema compact notation
 
 #### 1.1 Physical Data Model
 
+On Figure 1, it's presented the Relational Schema through a Physical Data Model generated using StarUML.
+
+![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/Relational%20Schema.png)
+
 Figure 1: Physical Data Model
 
 #### 1.2 Attributes Domains
