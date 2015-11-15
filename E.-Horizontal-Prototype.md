@@ -87,7 +87,7 @@ Figure 11: Search Scenario
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_entity_tickets_management.png)
 
-Figure 12: Entity Tickets Management
+Figure 12: Entity Tickets Management Scenario
 
 #### 3.11 Scenario 11: Routes
 
