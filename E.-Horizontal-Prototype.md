@@ -53,6 +53,10 @@ Figure 5: Add Ticket Scenario
 
 Figure 6: Edit Ticket Scenario
 
+#### 3.5 Scenario 5: Password Recovery
+
+![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_password_recovery.png)
+
 ### 4. Interfaces
 
 The presented interfaces describe the main content of the Web pages and their priority. Also, these interfaces help the development team to forecast the functionalities and behavior of the final product screens.
