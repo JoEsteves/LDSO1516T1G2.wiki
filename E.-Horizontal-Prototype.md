@@ -63,6 +63,8 @@ Figure 7: Password Recovery Scenario
 
 ![](https://github.com/JoEsteves/LDSO1516T1G2/blob/master/images/scenarios/scenario_suggest_ticket.png)
 
+Figure 8: Suggest Ticket Scenario
+
 ### 4. Interfaces
 
 The presented interfaces describe the main content of the Web pages and their priority. Also, these interfaces help the development team to forecast the functionalities and behavior of the final product screens.
