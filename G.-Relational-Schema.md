@@ -23,7 +23,43 @@ On Figure 1, it's presented the Relational Schema through a Physical Data Model 
 
 Figure 1: Physical Data Model
 
+Below it's presented the Relational Schema according to compact notation used in Table 1 (with the respective domains).
+
+| Table |
+|-------|
+| Administrators(<u>administratorID</u>: INTEGER → Users) |
+| Countries(<u>countryID</u>: INTEGER, name: STRING, tag: STRING) |
+| Entities(<u>entityID</u>: INTEGER, name: STRING, tag: STRING, description: STRING, categoryID: INTEGER → EntitiesCategories) |
+| EntitiesCategories(<u>categoryID</u>: INTEGER, name: STRING, description: STRING) |
+| EntitiesImages(<u>entityImageID</u>: INTEGER, max_width: INTEGER, max_height: INTEGER, entityID: INTEGER → Entities) |
+| Images(<u>imageID</u>: INTEGER, upload_date: DATE, alt: STRING, path: STRING) |
+| Locations(<u>locationID</u>: INTEGER, latitude: INTEGER, longitude: INTEGER, street: STRING, gmaps: FALSE, countryID: INTEGER → Countries) |
+| Moderators(<u>moderatorID</u>: INTEGER, begin_date: DATE) |
+| Notifications(<u>notificationID</u>: INTEGER, title: STRING, message: STRING, notification_date: DATE, entityID: INTEGER → Entities, ticketID: INTEGER → Tickets, moderatorID: INTEGER → Moderators) |
+| Privileges(<u>privilegeID</u>: INTEGER, name: STRING, description: STRING) |
+| Recoveries(<u>recoveryID</u>: INTEGER, userID: INTEGER → Users, recovery_date: DATE, token: STRING, finished: BOOLEAN) |
+| RegEmails(<u>regEmailID</u>: INTEGER, subject: STRING, body: TEXT, email: STRING, sent_date: date, userID: INTEGER → Users) |
+| Status(<u>statusID</u>: INTEGER, name: STRING, description: STRING) |
+| Suggestions(<u>suggestionID</u>, ticketID: INTEGER → Tickets, statusID: INTEGER → Status, sug_date: DATE, description: STRING) |
+| Tickets(<u>ticketID</u>: INTEGER, title: STRING, description: TEXT, upload_date: DATE, userID: INTEGER → Users, statusID: INTEGER → Status, categoryID: INTEGER → TicketCategories, locationID: INTEGER → Locations) |
+| TicketsCategories(<u>categoryID</u>: INTEGER, name: STRING, description: STRING) |
+| TicketsImages(<u>ticketImageID</u>: INTEGER → Images, description: STRING, ticketID: INTEGER → Tickets) |
+| TicketsPerEntity(<u>ticketID</u>: INTEGER → Tickets, <u>entityID</u>: INTEGER → Entities, notification_date: DATE, end_date: DATE) |
+| Users(<u>userID</u>: INTEGER, name: STRING, username: USERNAME, email: STRING, password: PASSWORD, reg_date: DATE, last_online: DATE, privilegeID: INTEGER → Privileges) |
+| UsersImages(<u>userImageID</u>: INTEGER, max_width: INTEGER, max_height: INTEGER, userID: INTEGER → Users) |
+| Votes(<u>userID</u>: INTEGER → Users, <u>ticketID</u>: INTEGER → Tickets, vote: BOOLEAN, vote_date: DATE) |
+
 #### 1.2 Attributes Domains
+
+| Name | Description |
+|---------|----------|
+| FALSE | BOOLEAN DEFAULT false |
+| GENDER | CHAR 'F' OR 'M' |
+| PASSWORD | STRING with at most 60 characters |
+| TRUE | BOOLEAN DEFAULT true |
+| USERNAME | STRING between 5 and 20 characters | 
+
+Table 3: Attributes Domains
 
 #### 1.3 Tuple CHECKs
 
