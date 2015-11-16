@@ -25,7 +25,7 @@ Figure 1: Physical Data Model
 
 Below it's presented the Relational Schema according to compact notation used in Table 1 (with the respective domains).
 
-| Table |
+| Relations |
 |-------|
 | Administrators(<u>administratorID</u>: INTEGER → Users) |
 | Countries(<u>countryID</u>: INTEGER, name: STRING, tag: STRING) |
@@ -49,6 +49,8 @@ Below it's presented the Relational Schema according to compact notation used in
 | UsersImages(<u>userImageID</u>: INTEGER, max_width: INTEGER, max_height: INTEGER, userID: INTEGER → Users) |
 | Votes(<u>userID</u>: INTEGER → Users, <u>ticketID</u>: INTEGER → Tickets, vote: BOOLEAN, vote_date: DATE) |
 
+Table 2: CityFix Relational Schema compact notation
+
 #### 1.2 Attributes Domains
 
 | Name | Description |
@@ -62,6 +64,18 @@ Below it's presented the Relational Schema according to compact notation used in
 Table 3: Attributes Domains
 
 #### 1.3 Tuple CHECKs
+
+##### 1.3.1 Images
+
+```sql
+CREATE TABLE Images(
+   ...
+   upload_date: DATE NOT NULL,
+   alt: STRING,
+   ...
+   CHECK (upload_date = CURRENT_DATE)
+);
+```
 
 ### 2. Normalization
 
