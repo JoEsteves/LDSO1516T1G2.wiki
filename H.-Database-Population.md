@@ -10,6 +10,7 @@ This section includes the complete script to create the database, including all 
 CREATE TABLE Administrators (
    administratorID     INTEGER,
    CONSTRAINT admin_pk PRIMARY KEY (administratorID),
-   CONSTRAINT admin_user_fk FOREIGN KEY (administratorID) REFERENCES Users(userID) ON UPDATE CASCADE ON DELETE CASCADE
+   CONSTRAINT admin_user_fk FOREIGN KEY (administratorID) 
+   REFERENCES Users(userID) ON UPDATE CASCADE ON DELETE CASCADE
 );
 ```
