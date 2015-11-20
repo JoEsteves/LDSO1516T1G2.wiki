@@ -201,3 +201,116 @@ CREATE TABLE Suggestions (
 );
 ```
 
+**Tickets**
+
+```sql
+CREATE TABLE Tickets (
+   ticketID INTEGER,
+   title STRING,
+   description TEXT,
+   upload_date DATE,
+   userID INTEGER,
+   statusID INTEGER,
+   categoryID INTEGER,
+   locationID INTEGER,
+   CONSTRAINT ticket_pk PRIMARY KEY (ticketID),
+   CONSTRAINT user_fk FOREIGN KEY (userID)
+   REFERENCES Users (userID) ON UPDATE CASCADE ON DELETE CASCADE,
+   CONSTRAINT status_fk FOREIGN KEY (statusID)
+   REFERENCES Status (statusID) ON UPDATE CASCADE ON DELETE SET NULL,
+   CONSTRAINT category_fk FOREIGN KEY (categoryID)
+   REFERENCES TicketsCategories (categoryID) ON UPDATE CASCADE ON DELETE SET NULL,
+   CONSTRAINT location_fk FOREIGN KEY (locationID)
+   REFERENCES Locations (locationID) ON UPDATE CASCADE ON DELETE SET NULL
+);
+```
+
+**TicketsCategories**
+
+```sql
+CREATE TABLE TicketsCategories (
+   categoryID INTEGER,
+   name STRING,
+   description STRING,
+   CONSTRAINT category_pk PRIMARY KEY (categoryID)
+);
+```
+
+**TicketsImages**
+
+```sql
+CREATE TABLE TicketsImages (
+   ticketImageID INTEGER,
+   description STRING,
+   ticketID INTEGER,
+   CONSTRAINT ticket_image_pk PRIMARY KEY (ticketImageID),
+   CONSTRAINT ticket_image_fk FOREIGN KEY (ticketImageID)
+   REFERENCES Images (imageID) ON UPDATE CASCADE ON DELETE CASCADE,
+   CONSTRAINT ticket_fk FOREIGN KEY (ticketID)
+   REFERENCES Tickets (ticketID) ON UPDATE CASCADE ON DELETE CASCADE
+);
+```
+
+**TicketsPerEntity**
+
+```sql
+CREATE TABLE TicketsPerEntity (
+   ticketID INTEGER,
+   entityID INTEGER,
+   notification_date DATE,
+   end_date DATE,
+   CONSTRAINT ticket_entity_pk PRIMARY KEY (ticketID, entityID),
+   CONSTRAINT ticket_fk FOREIGN KEY (tickerID)
+   REFERENCES Tickets (ticketID) ON UPDATE CASCADE ON DELETE CASCADE,
+   CONSTRAINT entity_fk FOREIGN KEY (entityID)
+   REFERENCES Entities (entityID) ON UPDATE CASCADE ON DELETE CASCADE
+);
+```
+
+**Users**
+
+```sql
+CREATE TABLE Users (
+   userID INTEGER,
+   name STRING,
+   username STRING,
+   email STRING,
+   password PASSWORD,
+   reg_date DATE,
+   last_online DATE,
+   privilegeID INTEGER,
+   CONSTRAINT user_pk PRIMARY KEY (userID),
+   CONSTRAINT privilege_fk FOREIGN KEY (privilegeID)
+   REFERENCES Privileges (privilegeID) ON UPDATE CASCADE ON DELETE CASCADE
+);
+```
+
+**UsersImages**
+
+```sql
+CREATE TABLE UsersImages (
+   userImageID INTEGER,
+   max_width INTEGER,
+   max_height INTEGER,
+   userID INTEGER,
+   CONSTRAINT user_image_pk PRIMARY KEY (userImageID),
+   CONSTRAINT user_image_fk FOREIGN KEY (userImageID)
+   REFERENCES Images (imageID) ON UPDATE CASCADE ON DELETE CASCADE,
+   CONSTRAINT user_fk FOREIGN KEY (userID)
+   REFERENCES Users (userID) ON UPDATE CASCADE ON DELETE CASCADE
+);
+```
+
+**Votes**
+
+```sql
+CREATE TABLE Votes (
+   userID INTEGER,
+   ticketID INTEGER,
+   vote BOOLEAN,
+   vote_date DATE,
+   CONSTRAINT user_pk PRIMARY KEY (userID),
+   CONSTRAINT ticket_fk FOREIGN KEY (ticketID)
+   REFERENCES Tickets (ticketID) ON UPDATE CASCADE ON DELETE CASCADE
+);
+```
