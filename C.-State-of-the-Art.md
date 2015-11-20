@@ -52,7 +52,7 @@ AngularJS is a structural framework for dynamic web apps. It lets using HTML as 
 * Not secure - being JavaScript only framework, applications written are not safe. Server side authentication and authorization is must to keep an application secure;
 * Not degradable - if the user disables JavaScript then the user will just see the basic page and nothing more.
 
-#### 2. Applications
+### 2. Applications
 
 ### References
 
