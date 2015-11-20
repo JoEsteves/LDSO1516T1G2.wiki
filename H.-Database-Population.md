@@ -17,7 +17,7 @@ CREATE TABLE Administrators (
 
 **Countries**
 
-```
+```sql
 CREATE TABLE Countries (
    countryID    INTEGER,
    name STRING,
