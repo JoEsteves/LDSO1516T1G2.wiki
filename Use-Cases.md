@@ -47,3 +47,25 @@
 |US102 |View Ticket |Medium |As a Moderator I want to change information of a ticket so that I can update the current status, etc |5 |
 
 
+
+**Entity**
+
+|Identifier |Name |Priority |Description |Cost |
+|----------|:---:|:-------:|:----------:|:---:|
+|US401 |Entity tickets |High |As an Entity I want to access the tickets associated with me so that I can take action on solving those problems |3 |
+|US402 |Change Ticket State |High |As an Entity I want to change a ticket’s state so that an active user may know the current state of that specific problem |1 |
+|US403 |Filter Tickets |Low |As an Entity i want to filter tickets so that I can optimize my schedule |8 |
+
+
+
+**Administrator**
+
+|Identifier |Name |Priority |Description |Cost |
+|----------|:---:|:-------:|:----------:|:---:|
+|US501 |Manage Users |High |As an Administrator I want to manage users so that I can delete or mute an user if necessary |3 |
+|US402 |Manage Content |High |As an Administrator I want to manage the system’s content so that whenever a change is necessary, there is permission to do so |5 |
+|US403 |Statistics |Low |As an Administrator I want to get statistics so that I can know information about my system |8 |
+
+
+
+
