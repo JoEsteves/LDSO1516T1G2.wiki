@@ -36,3 +36,14 @@
 |US209 |Associate Image to Ticket |High |As an User I want to associate an image to a ticket so that an user or entity can easily detect what’s happening on that location |5 |
 |US210 |Ticket Suggestion |Medium |As an User I want to suggest changes to a ticket so that whenever I think an update must be, it shall be considered |5 |
 |US211 |Ticket Search |High |As an User I want to search all public tickets so that I can see information on tickets others submitted |3 |
+
+
+
+**Moderator**
+
+|Identifier |Name |Priority |Description |Cost |
+|----------|:---:|:-------:|:----------:|:---:|
+|US301|Validate Tickets |High |As a Moderator I want to validate tickets so that an entity can solve the problem |1 |
+|US102 |View Ticket |Medium |As a Moderator I want to change information of a ticket so that I can update the current status, etc |5 |
+
+
