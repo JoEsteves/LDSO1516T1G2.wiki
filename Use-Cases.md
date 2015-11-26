@@ -9,6 +9,7 @@
 |US005 |Facebook Register |Low |As a Visitor, I want to register myself with my Facebook account so that my basic information is already filled automatically |8 |
 
 
+
 **Authenticated**
 
 |Identifier |Name |Priority |Description |Cost |
@@ -17,3 +18,21 @@
 |US102 |View Ticket |High |As an User I want to view a ticket’s content so that I can know if there is a problem near my location and what actually happened |3 |
 |US103 |Logout |High |As an Authenticated I want to be able to logout from the system so that I can terminate my session correctly |1 |
 |US104 |Profile |Medium |As an Authenticated I want to see and edit my profile so that I can change my basic information and authentication credentials |3 |
+
+
+
+**User**
+
+|Identifier |Name |Priority |Description |Cost |
+|----------|:---:|:-------:|:----------:|:---:|
+|US201 |Add Ticket |High |As an User I want to submit a ticket to the system so that I can show that there’s a problem near my location |3 |
+|US202 |Edit Ticket |High |As an User I want to edit a ticket i own in the system so that I can update its information |5 |
+|US203 |Remove Ticket |High |As an User I want to remove a ticket I own so that I can hide its content from the public |2 |
+|US204 |Associate Category |High |As an User I want to associate a ticket to a category so that it helps to solve a problem |1 |
+|US205 |Manual Location |Medium |As an User I want to manually add a location so that I can add a ticket after a situation when I didn’t have internet connection |8 |
+|US206 |Automatic Location |High |As an User I want the system to automatically detect my location so that I don’t have to add it manually |8 |
+|US207 |Vote |High |As an User I want to vote on a ticket so that I can contribute to the truthfulness of that ticket and its respective user |3 |
+|US208 |List My Tickets |Medium |As an User I want to have access to a list of my submitted tickets so that I can keep track of their status |3 |
+|US209 |Associate Image to Ticket |High |As an User I want to associate an image to a ticket so that an user or entity can easily detect what’s happening on that location |5 |
+|US210 |Ticket Suggestion |Medium |As an User I want to suggest changes to a ticket so that whenever I think an update must be, it shall be considered |5 |
+|US211 |Ticket Search |High |As an User I want to search all public tickets so that I can see information on tickets others submitted |3 |
