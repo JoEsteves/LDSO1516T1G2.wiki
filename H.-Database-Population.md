@@ -314,9 +314,3 @@ CREATE TABLE Votes (
    REFERENCES Tickets (ticketID) ON UPDATE CASCADE ON DELETE CASCADE
 );
 ```
-
-### 2. Database Population
-
-### 3. Triggers
-
-### 4. Stored Procedures
