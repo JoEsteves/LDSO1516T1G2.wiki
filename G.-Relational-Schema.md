@@ -81,14 +81,6 @@ CREATE TABLE Images(
 
 Data normalization is a process in which data attributes within a data model are organized to increase the cohesion of entity types. In other words, the goal of data normalization is to reduce and even eliminate data redundancy <a href = "https://github.com/JoEsteves/LDSO1516T1G2/wiki/M.-Bibliography">[Ambler13]</a>.
 
-#### 2.1 Functional Dependencies
-
-#### 2.2 Boyce-Codd Normal Form (BCNF)
-
-```
-A relation is in BCNF if for every non-trivial FD X → A, X is a superkey.
-```
-
 ### 3. Schema Tuning
 
 A Database Tuning is defined as an ongoing process of achieving maximum performance from all components of a database system <a href = "https://github.com/JoEsteves/LDSO1516T1G2/wiki/M.-Bibliography">[Shasha92]</a>
